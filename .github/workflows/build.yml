@@ -1,11 +1,6 @@
 name: C/C++ (Linux)
 
-on:
-  push:
-    branches: [ master, dev_001 ]
-  pull_request:
-    branches: [ master, dev_001 ]
-    
+on: workflow_dispatch
 jobs:
   main:
     name: Build C/C++
